@@ -1,4 +1,7 @@
-<center><h1> best viewed on laptops </h1></center>
+<p align="center"><h1> best viewed on laptops </h1></p>
+<p align="center">
+    <h2>vote for me on <a href="https://forms.gle/r3bhqtSVaR9UfhVZ6">here</a></h2>
+</p>
 <center>
 <p align="center"> <img src=https://file.garden/Z1wsLskJxRiY2oPJ/shits.pnj width=1080></img> </p>
 <div align="center">
