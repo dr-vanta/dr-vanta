@@ -120,7 +120,7 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
     <br>
     $${\color{#4E4977}thank\ you\ for\ spending\ time\ with\ me!\ <3}$$
     <br>
-    <img align="center" src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled101_20261203150153.png" width=600></img>
+    <img align="center" src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled101_20261203150920.png" width=600></img>
     <br>
     $${\color{#534D79}art\ by\ earl-grey-mp4\ on\ github!}$$
     <br>
