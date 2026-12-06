@@ -118,7 +118,7 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
     <br>
     $${\color{#534D79}whisper\ to\ be\ added\ or\ removed!}$$
     <br>
-    $${\color{#4E4977}thank\ you\ for\ spending\ time\ with\ me!\ <3}$$
+    $${\color{#4E4977}686F706520796F7520677579732061726520646F696E672077656C6C20616E642069206C6F766520796F7520616C6C20666F722068616E67696E67206F75742077697468206D6520286576656E20696620736F6D65206F6620757320646F6E742074616C6B20736F6D6574696D657329}$$
     <br>
     <img align="center" src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled101_20261203150920.png" width=600></img>
     <br>
