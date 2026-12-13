@@ -1,3 +1,5 @@
+<p align="center">hold on i need to jolly myself </p>
+<!--------
 <p align="center"><h1> best viewed on laptops </h1></p>
 <p align="center"> <img src=https://file.garden/Z1wsLskJxRiY2oPJ/shits.pnj width=1080></img> </p>
 <div align="center">
@@ -122,4 +124,4 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
     $${\color{#534D79}thank\ you!}$$
 </details>
 </div>
-<!--------  -------------->
+-------------->
