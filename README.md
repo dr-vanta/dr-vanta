@@ -1,16 +1,14 @@
-<p align="center">hold on i need to jolly myself </p>
-<!--------
-<p align="center"><h1> best viewed on laptops </h1></p>
-<p align="center"> <img src=https://file.garden/Z1wsLskJxRiY2oPJ/shits.pnj width=1080></img> </p>
+<p align="center"><h1> best viewed on laptops and it's my theme for now for christmas-new year</h1></p>
+<p align="center"> <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/divider" width=1080></img> </p>
 <div align="center">
     
-| <img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled76_20261101074629.png"></img> | <img align="center" src="https://hits.sh/github.com.svg?style=plastic&label=Vantacorp%20Followers&extraCount=15754&color=333E69&labelColor=141B3B"></img> |
+| <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/favicon%20%234.png" width=30></img> | <img align="center" src="https://hits.sh/github.com.svg?style=plastic&label=Vantacorp%20Followers&extraCount=15754&color=538276&labelColor=997E98"></img> |
 | :---: | :--- |
 </div>
 
 <div align="center">
     
-<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1621_20260912224812.png" width=423>
+<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/berial.png" width=423>
 <p align="right">
     <table style="width:100%">
         <tr>
@@ -18,18 +16,18 @@
                 <br>
                 <br>
                 <div align="center">
-                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/don't%20get%20me%20wrong.com"/>
+                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/typing.com"/>
                     <br>
                     ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎
-$${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141B3B}eric}$$ <img src="https://file.garden/Z1wsLskJxRiY2oPJ/Metal_Type_Icon.webp" width=20></img> $${\color{#615C83}he}$$ <i>/</i> $${\color{#615C83}him}$$                    ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ 
+$${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997E98}eric}$$ <img src="https://file.garden/Z1wsLskJxRiY2oPJ/Metal_Type_Icon.webp" width=20></img> $${\color{#7E727D}he}$$ <i>/</i> $${\color{#7E727D}him}$$                    ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ 
                     <br>
-                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/moop.gifv" width=20></img> . <img src="https://64.media.tumblr.com/8e06662a7497613442d284c93f5c75a5/7b0286a18540dd76-62/s75x75_c1/1652c06637d07586436ca0f36b883904a637b10d.gifv" width=15></img><img src="https://64.media.tumblr.com/3a3ea39280a1a71a403f02e3ca2418ae/7b0286a18540dd76-ae/s75x75_c1/805123a90d1a8f1f364337070f17f3ae15428542.gifv" width=15></img> $${\color{#141B3B}𓂃}$$  <a href="https://www.imood.com/users/dr_vanta"><img src="https://moods.imood.com/display/uname-dr_vanta/fg-293463/bg-656287/imood.gif" /></a>
+                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/favicon%20%231" width=20></img> . <img src="https://64.media.tumblr.com/8e06662a7497613442d284c93f5c75a5/7b0286a18540dd76-62/s75x75_c1/1652c06637d07586436ca0f36b883904a637b10d.gifv" width=15></img><img src="https://64.media.tumblr.com/3a3ea39280a1a71a403f02e3ca2418ae/7b0286a18540dd76-ae/s75x75_c1/805123a90d1a8f1f364337070f17f3ae15428542.gifv" width=15></img> $${\color{#997E98}𓂃}$$  <a href="https://www.imood.com/users/dr_vanta"><img src="https://moods.imood.com/display/uname-dr_vanta/fg-518174/bg-897788/imood.gif" /></a>
                     <br>
-                    $${\color{#}ENTP}$$ <i>so/sx3</i><sup>w4</sup><i>79</i> <img src="https://file.garden/Z1wsLskJxRiY2oPJ/c745871320da82da3bffd4382443afc384801a45.gifv" width=20> <ins>always</ins> <sub>iwc</sub>
+                    $${\color{#}ENTP}$$ <i>so/sx3</i><sup>w4</sup><i>79</i> <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/favicon%20%232" width=20> <ins>always</ins> <sub>iwc</sub>
                     <br>
-                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1619_20260912184950.png" width=200>
+                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/banner" width=200>
                     <br>
-                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/meep.gifv" width=20>$${\color{#333E69}—}$$
+                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/favicon%20%233" width=20>$${\color{#538276}—}$$
                 </div>
                 
 <div align="center">
@@ -37,7 +35,7 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
                     <tr>
                         <td>
                     
-[<img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1622_20260912224914.png" width=30>](https://fluffle.cc/drvanta-clockwork) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1623_20260912224931.png" width=30>](https://chronosrebirth.atabook.org/) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1624_20260912224957.png" width=30>](https://guns.lol/dr._vanta) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1625_20260912224851.png" width=30>](https://drvanta-azure.straw.page/)
+[<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/linke%20favicon%20%231" width=30>](https://fluffle.cc/drvanta-clockwork) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%232" width=30>](https://chronosrebirth.atabook.org/) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%233" width=30>](https://guns.lol/dr._vanta) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%234" width=30>](https://drvanta-azure.straw.page/)
 </td>
 </tr>
 </table>
@@ -50,22 +48,20 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
             </td>
         </tr>
     </table>
-<a href="https://rentry.co/edgylords"><img src=https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1626_20260912232408.png width=75></a>ㅤ<a href="https://repris.org/banny-and-bon"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1628_20260912232906.png" width=75></a>ㅤ<a href="https://rentry.co/tbd-anomalies"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled30_20260929105355.png" width=75></a>ㅤㅤㅤㅤㅤㅤㅤ
+<a href="https://rentry.co/edgylords"><img src=https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20edgylords width=75></a>ㅤ<a href="https://repris.org/banny-and-bon"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20banny%20and%20bon.png" width=75></a>ㅤ<a href="https://rentry.co/tbd-anomalies"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20tbd-anomalies" width=75></a>ㅤㅤㅤㅤㅤㅤㅤ
 </p>
-<p align="center"> <img src=https://file.garden/Z1wsLskJxRiY2oPJ/shits.pnj width=1080></img> </p>
+<p align="center"> <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/divider" width=1080></img> </p>
 </div>
 <div align="center">
     <details>
-        <summary>  $${\color{#3C416D}thank\ you\ (award\ accounts\ I\ am\ on)}$$   </summary>
-
-<img src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled1629_20260912235312.png" align="right" width=125>
-         
+        <summary>  $${\color{#C79AC6}thank\ you\ (award\ accounts\ I\ am\ on)}$$   </summary>
+        
 [pt-players](https://github.com/pt-players), [title-town](https://github.com/title-town), [pt-fashion](https://github.com/pt-fashion), [pt-walk-of-fame](https://github.com/pt-walk-of-fame), [pt-hall-of-media](https://github.com/pt-hall-of-media), [pt-friendships](https://github.com/pt-friendships) (ty for putting my message for those peeps <3), [pt-heavyfickin](https://github.com/pt-heavyfictkin), [PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall), [forsakentown](https://github.com/forsakentown), [choco-town](https://github.com/choco-town), [music-town](https://github.com/music-town), [pt-of-forsaken](https://github.com/pt-of-forsaken), [pt-icon](https://github.com/pt-icon), [pt-ship-nominations](https://github.com/pt-ship-nominations) (me and him ♡), [kaotown](https://github.com/kaotown), [paw-town](https://github.com/paw-town), [casinotown](https://github.com/casinotown), [daggerstruckmage](https://github.com/daggerstruckmage), [pt-everypony](https://github.com/pt-everypony), [THE-TEMPIST](https://github.com/THE-TEMPIST), [Bunny-town](https://github.com/Bunny-town), [juminotown](https://github.com/juminotown), [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS), [pt-pokemon](https://github.com/pt-pokemon), [pt-fandom](https://github.com/pt-fandom), [Knox-Event](https://github.com/Knox-Event)
 <br>
 <br>
 <br>
 <details>
-        <summary>$${\color{#293463}what\ I\ gotta\ say\ to\ losers}$$</summary>
+        <summary>$${\color{#518174}what\ I\ gotta\ say\ to\ losers}$$</summary>
     <br>
     if you're a friend and want a heartfelt message, let me know! :~D
     <br>
@@ -98,30 +94,24 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
     
 </details>
 <details>
-        <summary>$${\color{#3C416D}friends\ list}$$</summary>
-    Σ>―(〃°ω°〃)♡→ $${\color{#262F5C}awesome\ partner}$$: <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>
+        <summary>$${\color{#C79AC6}friends\ list}$$</summary>
+    Σ>―(〃°ω°〃)♡→ $${\color{#568379}awesome\ partner}$$: <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>
     <br>
-    $${\color{#262F5C}my\ qppbffuteotpictambnr}$$: <a href="https://github.com/no1bestPisschugger">no1bestPisschugger</a> ꉂ(˵˃ ᗜ ˂˵)
+    $${\color{#568379}my\ qppbffuteotpictambnr}$$: <a href="https://github.com/no1bestPisschugger">no1bestPisschugger</a> ꉂ(˵˃ ᗜ ˂˵)
     <br>
-    $${\color{#283458}edgylords}$$: <a href="https://github.com/viimsey">viimsey</a>, <a href="https://github.com/star-employee">star-employee</a>, <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>, <a href="https://github.com/zephyrclysm">zephyrclysm</a>, <a href="https://github.com/SamuelTDemon">SamuelTDemon</a>, <a href="https://github.com/Symptoms-of-Devotion">Symptoms-of-Devotion</a>, charlie (•˕ •マⳊ 
+    $${\color{#7F737E}edgylords}$$: <a href="https://github.com/viimsey">viimsey</a>, <a href="https://github.com/star-employee">star-employee</a>, <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>, <a href="https://github.com/zephyrclysm">zephyrclysm</a>, <a href="https://github.com/SamuelTDemon">SamuelTDemon</a>, <a href="https://github.com/Symptoms-of-Devotion">Symptoms-of-Devotion</a>, charlie (•˕ •マⳊ 
     <br>
-    ૮₍ ´• ˕ •` ₎ა $${\color{#283458}tower\ of\ rotten\ babies}$$: <a href="https://github.com/kaite-kina">kaite-kina</a>, <a href="https://github.com/RavensGraveCooperation">RavensGraveCooperation</a>, <a href="https://github.com/RIBBON-RABBIT">RIBBON-RABBIT</a>
+    ૮₍ ´• ˕ •` ₎ა $${\color{#7F737E}tower\ of\ rotten\ babies}$$: <a href="https://github.com/kaite-kina">kaite-kina</a>, <a href="https://github.com/RavensGraveCooperation">RavensGraveCooperation</a>, <a href="https://github.com/RIBBON-RABBIT">RIBBON-RABBIT</a>
     <br>
-    $${\color{#283458}and\ one\ duo}$$: <a href="https://github.com/Coinsflips">Coinsflips</a> ٩(^ᗜ^ )و ´-
+    $${\color{#7F737E}and\ one\ duo}$$: <a href="https://github.com/Coinsflips">Coinsflips</a> ٩(^ᗜ^ )و ´-
     <br>
-    (／￣(ｴ)￣)／ $${\color{#283458}my\ kids}$$: <a href="https://github.com/married-inred">married-inred</a>, <a href="https://github.com/SpawnKilla0123">SpawnKilla0123</a>, <a href="https://github.com/NoOneVinlandAmerican">NoOneVinlandAmerican</a>, <a href="https://github.com/ragingcalamity">ragingcalamity</a>, <a href="https://github.com/chizuru8">chizuru8</a>, <a href="https://github.com/Sunnyzarts">Sunnyzarts</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>
+    (／￣(ｴ)￣)／ $${\color{#7F737E}my\ kids}$$: <a href="https://github.com/married-inred">married-inred</a>, <a href="https://github.com/SpawnKilla0123">SpawnKilla0123</a>, <a href="https://github.com/NoOneVinlandAmerican">NoOneVinlandAmerican</a>, <a href="https://github.com/ragingcalamity">ragingcalamity</a>, <a href="https://github.com/chizuru8">chizuru8</a>, <a href="https://github.com/Sunnyzarts">Sunnyzarts</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>
     <br>
-    $${\color{#283458}oomfs}$$: <a href="https://github.com/R0CKETLAUNCHER">R0CKETLAUNCHER</a>, <a href="https://github.com/MochiDachi">MochiDachi</a>, <a href="https://github.com/SomethingWasHere">SomethingWasHere</a>, <a href="https://github.com/lovelymmj">lovelymmj</a>, <a href="https://github.com/N1TEB0I">N1TEB0I</a>, <a href="https://github.com/UnluckiestGamble">UnluckiestGamble</a>, <a href="https://github.com/Chemicalshot">Chemicalshot</a>, <a href="https://github.com/Coinsflips">Coinsflips</a>, <a href="https://github.com/SONNELLINOENTHUSIAST">SONNELLINOENTHUSIAST</a> (fat bum twin), <a href="https://github.com/ESSH-DiamonGold">ESSH-DiamonGold</a>, <a href="https://github.com/putmetorestimnotyourstosave">putmetorestimnotyourstosave</a>, <a href="https://github.com/garbagenoise">garbagenoise</a>, <a href="https://github.com/cutewidget">cutewidget</a>, <a href="https://github.com/Jsmn-T">Jsmn-T</a>, <a href="https://github.com/Atychiphxbia">Atychiphxbia</a>, <a href="https://github.com/ArtistsLeafRibbon">ArtistsLeafRibbon</a>, <a href="https://github.com/solarx-luvr">solarx-luvr</a>, <a href="https://github.com/joyfulplayer">joyfulplayer</a>, <a href="https://github.com/forgottenfeelings">forgottenfeelings</a>, <a href="https://github.com/rationex">rationex</a>, <a href="https://github.com/deathriders">deathriders</a>, <a href="https://github.com/lietpol">lietpol</a>, <a href="https://github.com/St2rZs">St2rZs</a>, <a href="https://github.com/Bloodymuch">Bloodymuch</a>, <a href="https://github.com/zEtern4lFus3">zEtern4lFus3</a>, <a href="https://github.com/LostInMyDreams">LostInMyDreams</a>, <a href="https://github.com/naturalharmoniaa">naturalharmoniaa</a>, <a href="https://github.com/DaninGH">DaninGH</a>, <a href="https://github.com/aven7turine">aven7turine</a>, <a href="https://github.com/dookie527">dookie527</a>, <a href="https://github.com/DEBTHVERIFIED">DEBTHVERIFIED</a>, <a href="https://github.com/bratpeki">bratpeki</a> (irl oomfie), <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD">DYNAMIC-OPERATIVE-MOTHERBOARD</a>, <a href="https://github.com/Thefreddiedary">Thefreddiedary</a>, <a href="https://github.com/spawnren">spawnren</a>, <a href="https://github.com/zackingaround">zackingaround</a>, <a href="https://github.com/theultimatekohamster">theultimatekohamster</a>, <a href="https://github.com/R3QUI3MSINN3R">R3QUI3MSINN3R</a>, <a href="https://github.com/flowersan02">flowersan02</a> ૮₍´˶• . • ⑅ ₎ა
+    $${\color{#7F737E}oomfs}$$: <a href="https://github.com/R0CKETLAUNCHER">R0CKETLAUNCHER</a>, <a href="https://github.com/MochiDachi">MochiDachi</a>, <a href="https://github.com/SomethingWasHere">SomethingWasHere</a>, <a href="https://github.com/lovelymmj">lovelymmj</a>, <a href="https://github.com/N1TEB0I">N1TEB0I</a>, <a href="https://github.com/UnluckiestGamble">UnluckiestGamble</a>, <a href="https://github.com/Chemicalshot">Chemicalshot</a>, <a href="https://github.com/Coinsflips">Coinsflips</a>, <a href="https://github.com/SONNELLINOENTHUSIAST">SONNELLINOENTHUSIAST</a> (fat bum twin), <a href="https://github.com/ESSH-DiamonGold">ESSH-DiamonGold</a>, <a href="https://github.com/putmetorestimnotyourstosave">putmetorestimnotyourstosave</a>, <a href="https://github.com/garbagenoise">garbagenoise</a>, <a href="https://github.com/cutewidget">cutewidget</a>, <a href="https://github.com/Jsmn-T">Jsmn-T</a>, <a href="https://github.com/Atychiphxbia">Atychiphxbia</a>, <a href="https://github.com/ArtistsLeafRibbon">ArtistsLeafRibbon</a>, <a href="https://github.com/solarx-luvr">solarx-luvr</a>, <a href="https://github.com/joyfulplayer">joyfulplayer</a>, <a href="https://github.com/forgottenfeelings">forgottenfeelings</a>, <a href="https://github.com/rationex">rationex</a>, <a href="https://github.com/deathriders">deathriders</a>, <a href="https://github.com/lietpol">lietpol</a>, <a href="https://github.com/St2rZs">St2rZs</a>, <a href="https://github.com/Bloodymuch">Bloodymuch</a>, <a href="https://github.com/zEtern4lFus3">zEtern4lFus3</a>, <a href="https://github.com/LostInMyDreams">LostInMyDreams</a>, <a href="https://github.com/naturalharmoniaa">naturalharmoniaa</a>, <a href="https://github.com/DaninGH">DaninGH</a>, <a href="https://github.com/aven7turine">aven7turine</a>, <a href="https://github.com/dookie527">dookie527</a>, <a href="https://github.com/DEBTHVERIFIED">DEBTHVERIFIED</a>, <a href="https://github.com/bratpeki">bratpeki</a> (irl oomfie), <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD">DYNAMIC-OPERATIVE-MOTHERBOARD</a>, <a href="https://github.com/Thefreddiedary">Thefreddiedary</a>, <a href="https://github.com/spawnren">spawnren</a>, <a href="https://github.com/zackingaround">zackingaround</a>, <a href="https://github.com/theultimatekohamster">theultimatekohamster</a>, <a href="https://github.com/R3QUI3MSINN3R">R3QUI3MSINN3R</a>, <a href="https://github.com/flowersan02">flowersan02</a> ૮₍´˶• . • ⑅ ₎ა
     <br>
     $${\color{#534D79}whisper\ to\ be\ added\ or\ removed!}$$
     <br>
     $${\color{#4E4977}686F706520796F7520677579732061726520646F696E672077656C6C20616E642069206C6F766520796F7520616C6C20666F722068616E67696E67206F75742077697468206D6520286576656E20696620736F6D65206F6620757320646F6E742074616C6B20736F6D6574696D657329}$$
-    <br>
-    <img align="center" src="https://file.garden/Z1wsLskJxRiY2oPJ/Untitled101_20261203150920.png" width=600></img>
-    <br>
-    $${\color{#534D79}art\ by\ earl-grey-mp4\ on\ github!}$$
-    <br>
-    $${\color{#534D79}thank\ you!}$$
 </details>
 </div>
--------------->
+<!-------- -------------->
