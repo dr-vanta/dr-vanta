@@ -8,7 +8,7 @@
 
 <div align="center">
     
-<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/berial.png" width=350>
+<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/berial.png" width=423>
 <p align="right">
     <table style="width:100%">
         <tr>
@@ -16,7 +16,7 @@
                 <br>
                 <br>
                 <div align="center">
-                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/typing.com"/>
+                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/typing.com" width=300/>
                     <br>
                     ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎
 $${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997E98}eric}$$ <img src="https://file.garden/Z1wsLskJxRiY2oPJ/Metal_Type_Icon.webp" width=20></img> $${\color{#7E727D}he}$$ <i>/</i> $${\color{#7E727D}him}$$                    ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ 
