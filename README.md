@@ -8,7 +8,7 @@
 
 <div align="center">
     
-<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/you%20better%20fit." width=323>
+<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/berial.png" width=323>
 <p align="right">
     <table style="width:100%">
         <tr>
