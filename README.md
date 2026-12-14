@@ -48,7 +48,7 @@ $${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997
             </td>
         </tr>
     </table>
-<a href="https://rentry.co/edgylords"><img src=https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20edgylords width=75></a>ㅤ<a href="https://repris.org/banny-and-bon"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20banny%20and%20bon.png" width=75></a>ㅤ<a href="https://rentry.co/tbd-anomalies"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20tbd-anomalies" width=75></a>ㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤ<a href="https://rentry.co/edgylords"><img src=https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20edgylords width=75></a>ㅤ<a href="https://repris.org/banny-and-bon"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20banny%20and%20bon.png" width=75></a>ㅤ<a href="https://rentry.co/tbd-anomalies"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20tbd-anomalies" width=75></a>ㅤㅤㅤㅤㅤㅤㅤ
 </p>
 <p align="center"> <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/divider" width=1080></img> </p>
 </div>
@@ -78,7 +78,7 @@ $${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997
                 although shy to talk to me, always know that I am always up for a conversation with you, no matter the situation. I hope only good things are in your path toward the future.
             </details>
             <details>
-                <summary><a href="https://github.com/viimsey">vivi</a></summary>
+                <summary><a href="https://github.com/viimsey">viimse/awesome chud</a></summary>
                 we love you, dad! every time you come online, we make memories together :~] Over the years, we shared our laughs, our sad moments, and practically everything you'd expect from a healthy relationship. I hope that you know that there is hope for you, no matter what your conflicting thoughts say.
             </details>
             <details>
