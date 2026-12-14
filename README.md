@@ -48,7 +48,7 @@ $${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997
             </td>
         </tr>
     </table>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://rentry.co/edgylords"><img src=https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20edgylords width=75></a>ㅤ<a href="https://repris.org/banny-and-bon"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20banny%20and%20bon.png" width=75></a>ㅤ<a href="https://rentry.co/tbd-anomalies"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20tbd-anomalies" width=75></a>ㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://rentry.co/edgylords"><img src=https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20edgylords width=75></a>ㅤ<a href="https://repris.org/banny-and-bon"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20banny%20and%20bon.png" width=75></a>ㅤ<a href="https://rentry.co/tbd-anomalies"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/shared%20page%20tbd-anomalies" width=75></a>ㅤㅤㅤㅤㅤㅤㅤ
 </p>
 <p align="center"> <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/divider" width=1080></img> </p>
 </div>
