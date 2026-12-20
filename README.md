@@ -1,4 +1,4 @@
-<p align="center"><h1> best viewed on laptops and it's my theme for now for christmas-new year</h1></p>
+<p align="center"><h1> best viewed on laptops and it's my theme for now for christmas-new year <br> <a href="https://forms.gle/PXFG3mvUTX1ULC8u5">submit your edgylord application today!</a></h1></p>
 <p align="center"> <img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/divider" width=1080></img> </p>
 <div align="center">
     
