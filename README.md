@@ -95,7 +95,7 @@ $${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997
 </details>
 <details>
         <summary>$${\color{#C79AC6}friends\ list}$$</summary>
-    Σ>―(〃°ω°〃)♡→ $${\color{#568379}awesome\ partner}$$: <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>
+    Σ>―(〃°ω°〃)♡→ $${\color{#568379}awesome\ partner/s}$$: <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>
     <br>
     $${\color{#568379}my\ qppbffuteotpictambnr}$$: <a href="https://github.com/no1bestPisschugger">no1bestPisschugger</a> ꉂ(˵˃ ᗜ ˂˵)
     <br>
@@ -103,7 +103,7 @@ $${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997
     <br>
     ૮₍ ´• ˕ •` ₎ა $${\color{#7F737E}tower\ of\ rotten\ babies}$$: <a href="https://github.com/kaite-kina">kaite-kina</a>, <a href="https://github.com/RavensGraveCooperation">RavensGraveCooperation</a>, <a href="https://github.com/RIBBON-RABBIT">RIBBON-RABBIT</a>
     <br>
-    $${\color{#7F737E}and\ one\ duo\ and\ THE\ chance\ to\ my\ lance}$$: <a href="https://github.com/Coinsflips">Coinsflips</a> ٩(^ᗜ^ )و ´-
+    $${\color{#7F737E}and\ one\ duo,\ THE\ chance\ to\ my\ lance,\ and\ my\ brother}$$: <a href="https://github.com/Coinsflips">Coinsflips</a> ٩(^ᗜ^ )و ´-
     <br>
     (／￣(ｴ)￣)／ $${\color{#7F737E}my\ kids}$$: <a href="https://github.com/married-inred">married-inred</a>, <a href="https://github.com/SpawnKilla0123">SpawnKilla0123</a>, <a href="https://github.com/NoOneVinlandAmerican">NoOneVinlandAmerican</a>, <a href="https://github.com/ragingcalamity">ragingcalamity</a>, <a href="https://github.com/chizuru8">chizuru8</a>, <a href="https://github.com/Sunnyzarts">Sunnyzarts</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>
     <br>
