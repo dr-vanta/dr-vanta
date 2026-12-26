@@ -35,7 +35,7 @@ $${\color{#897788}dr.}$$ $${\color{#518174}vanta}$$ <sub>or</sub> $${\color{#997
                     <tr>
                         <td>
                     
-[<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/linke%20favicon%20%231" width=30>](https://fluffle.cc/drvanta-clockwork) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%232" width=30>](https://chronosrebirth.atabook.org/) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%233" width=30>](https://guns.lol/dr._vanta) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%234" width=30>](https://drvanta-azure.straw.page/)
+[<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/linke%20favicon%20%231" width=30>](https://fluffle.cc/drvanta-andrew) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%232" width=30>](https://chronosrebirth.atabook.org/) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%233" width=30>](https://guns.lol/dr._vanta) [<img src="https://file.garden/Z1wsLskJxRiY2oPJ/jolly%20berial/link%20favicon%20%234" width=30>](https://drvanta-azure.straw.page/)
 </td>
 </tr>
 </table>
