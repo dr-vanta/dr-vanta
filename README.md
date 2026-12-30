@@ -80,8 +80,8 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
                 although shy to talk to me, always know that I am always up for a conversation with you, no matter the situation. I hope only good things are in your path toward the future.
             </details>
             <details>
-                <summary><a href="https://github.com/viimsey">vivi</a></summary>
-                we love you, dad! every time you come online, we make memories together :~] Over the years, we shared our laughs, our sad moments, and practically everything you'd expect from a healthy relationship. I hope that you know that there is hope for you, no matter what your conflicting thoughts say.
+                <summary><a href="https://github.com/viimsey">viimse</a></summary>
+                we love you! every time you come online, we make memories together :~] Over the years, we shared our laughs, our sad moments, and practically everything you'd expect from a healthy relationship. I hope that you know that there is hope for you, no matter what your conflicting thoughts say.
             </details>
             <details>
                 <summary><a href="https://github.com/star-employee">zixuan</a></summary> 
@@ -89,7 +89,20 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
             </details>
             <details>
                 <summary><a href="https://github.com/earl-grey-mp4">earl</a></summary> 
-                a dear friend of mine ever since 2019, from meeting in bloody animal jam to where we are now, I have valued our friendship ever since the beginning, and I can only pray you know that. we'll always stick by each other's backs no matter what happens to us. our friendship is goated, twin! :~D <br><small>hazelcappuccino canon trust</small>
+                a dear friend of mine ever since 2019, from meeting in bloody animal jam to where we are now, I have valued our friendship ever since the beginning, and I can only pray you know that. we'll always stick by each other's backs no matter what happens to us. our friendship is goated, twin! :~D <br><sub>hazelcappuccino canon trust</sub>
+            </details>
+            <details>
+                <summary><a href="https://github.com/Coinsflips">chance</a></summary>
+                my little brother! hi chancy! :~]
+                <br>
+                you always have something to say and always find fun games to play, it's never a dull moment with you! you've found at least 60 different games for us to play and they all somehow have some sort of gambling system in it slash jay slash positive (okay i like that about you okay...? okay... dont take it as an offense... dont slime me out, dude!)
+                <br>
+                okay in all seriousness, i seriously appreciate and love you for everything you've done so far; even if it was as little as to ask me a favour or staying next to me in pony town. we've shared some sad moments, sure, but we always try our best to keep the other happy and be there when needed. thanks for liking my art as well! i love you, little bro! we shall be chance and lance forever, okay...? okay... (one day, we will find a snow leopard lance somewhere source: trust me bro) slash platonic
+                <br>
+                when your lil brother is just a younger version of you:
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQsy9Tcaa6--jHy14Bqq2r0aFmcC0v8dLxoTkUo2A_WA&s=10">
+                <br>
+                <sub>DEAR LORD I FOUND THE WHITEST CHANCE AND LANCE ART UNDER THIS DEAR GOD 😢</sub>
             </details>
         </summary>
 </details>
