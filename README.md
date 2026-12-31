@@ -114,7 +114,7 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
     <br>
     $${\color{#262F5C}my\ qppbffuteotpictambnr}$$: <a href="https://github.com/no1bestPisschugger">no1bestPisschugger</a> ꉂ(˵˃ ᗜ ˂˵)
     <br>
-    ꒰ᐢ. .ᐢ꒱ $${\color{#262F5C}edgylords}$$: <a href="https://github.com/viimsey">viimsey</a>, <a href="https://github.com/star-employee">star-employee</a>, <a href="https://github.com/zephyrclysm">zephyrclysm</a>, <a href="https://github.com/SamuelTDemon">SamuelTDemon</a>, <a href="https://github.com/Symptoms-of-Devotion">Symptoms-of-Devotion</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>
+    ꒰ᐢ. .ᐢ꒱ $${\color{#262F5C}edgylords}$$: <a href="https://github.com/viimsey">viimsey</a>, <a href="https://github.com/star-employee">star-employee</a>, <a href="https://github.com/zephyrclysm">zephyrclysm</a>, <a href="https://github.com/SamuelTDemon">SamuelTDemon</a>, <a href="https://github.com/Symptoms-of-Devotion">Symptoms-of-Devotion</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>, <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>
     <br>
     $${\color{#283458}tower\ of\ rotten\ babies}$$: <a href="https://github.com/kaite-kina">kaite-kina</a>, <a href="https://github.com/RavensGraveCooperation">RavensGraveCooperation</a>, <a href="https://github.com/RIBBON-RABBIT">RIBBON-RABBIT</a> ૮₍ ´• ˕ •` ₎ა
     <br>
