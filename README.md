@@ -25,7 +25,7 @@ $${\color{blue}dr.}$$ $${\color{blue}vanta}$$ <sub>or</sub> $${\color{blue}eric}
                     <br>
                     $${\color{#}ENTP}$$ <i>so/sx3</i><sup>w4</sup><i>78</i> <img src="https://64.media.tumblr.com/4f9fec66df038e0d881af571a628f6bd/0cc79974855a6b71-a9/s75x75_c1/161fc39f7e10baf900ec8b440abffa7b6906e17e.gifv" width=20> <ins>always</ins> <sub>iwc</sub>
                     <br>
-                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/blu%20github/blu%203.png" width=200>
+                    <img src="https://file.garden/Z1wsLskJxRiY2oPJ/blu%20github/blu%203%20(banner).png" width=200>
                     <br>
                     <img src="https://64.media.tumblr.com/05d5c2d5eb6764f9d0f80a073ff20a91/eb7088c9bc9a98b3-58/s75x75_c1/b976ef5411335c0f514e95ad562e0b124290ca6e.gifv" width=20>$${\color{#333E69}—}$$
                 </div>
