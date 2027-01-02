@@ -116,7 +116,7 @@ $${\color{#656287}dr.}$$ $${\color{#293463}vanta}$$ <sub>or</sub> $${\color{#141
     <br>
     ꒰ᐢ. .ᐢ꒱ $${\color{#262F5C}edgylords}$$: <a href="https://github.com/viimsey">viimsey</a>, <a href="https://github.com/star-employee">star-employee</a>, <a href="https://github.com/zephyrclysm">zephyrclysm</a>, <a href="https://github.com/SamuelTDemon">SamuelTDemon</a>, <a href="https://github.com/Symptoms-of-Devotion">Symptoms-of-Devotion</a>, <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>, <a href="https://github.com/pastellcloudyy">pastellcloudyy</a>
     <br>
-    $${\color{#283458}tower\ of\ rotten\ babies}$$: <a href="https://github.com/kaite-kina">kaite-kina</a>, <a href="https://github.com/PerceivedDivinity ">PerceivedDivinity </a>, <a href="https://github.com/RIBBON-RABBIT">RIBBON-RABBIT</a> ૮₍ ´• ˕ •` ₎ა
+    $${\color{#283458}tower\ of\ rotten\ babies}$$: <a href="https://github.com/kaite-kina">kaite-kina</a>, <a href="https://github.com/PerceivedDivinity">PerceivedDivinity</a>, <a href="https://github.com/RIBBON-RABBIT">RIBBON-RABBIT</a> ૮₍ ´• ˕ •` ₎ა
     <br>
     (˶˃ ᵕ ˂˶) $${\color{#283458}siblings}$$: <a href="https://github.com/Coinsflips">Coinsflips</a>, <a href="https://github.com/star-employee">star-employee</a>, <a href="https://github.com/zephyrclysm">zephyrclysm</a>, <a href="https://github.com/SamuelTDemon">SamuelTDemon</a>, <a href="https://github.com/articfox62">articfox62</a>
     <br>
