@@ -8,7 +8,7 @@
 
 <div align="center">
     
-<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/blu%20github/blu%201.png" width=423>
+<img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/blu%20github/blu%201.png" width=300>
 <p align="right">
     <table style="width:100%">
         <tr>
